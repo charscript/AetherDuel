@@ -1,0 +1,19 @@
+{
+    "name": "AetherDuel.View",
+    "rootNamespace": "AetherDuel.View",
+    "references": [
+        "AetherDuel.Core",
+        "VContainer",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
